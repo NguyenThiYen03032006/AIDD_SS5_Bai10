@@ -119,6 +119,14 @@ select {
   gap: 12px;
 }
 
+.booking-search {
+  margin-bottom: 16px;
+}
+
+.booking-search input {
+  background: #ffffff;
+}
+
 .booking-card {
   display: flex;
   flex-direction: column;
